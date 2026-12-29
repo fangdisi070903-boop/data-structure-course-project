@@ -37,7 +37,7 @@
 #define GHOST_COUNT 4
 #define DOT_SCORE 10        /* 每颗豆子的分数 */
 #define FRAME_MS 110        /* 每帧毫秒数 */
-#define GHOST_EVERY 2       /* 每 2 帧幽灵移动一格 */
+#define GHOST_EVERY 3       /* 每 3 帧幽灵移动一格（比吃豆人慢，保证可玩性） */
 
 /* 循环队列容量：比地图格数多 1，避免“队头队尾相等”造成的容量损失 */
 #define QUEUE_MAX (MAP_ROWS * MAP_COLS + 1)
