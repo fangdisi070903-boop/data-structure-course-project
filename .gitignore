@@ -1,0 +1,10 @@
+# 编译产物
+pacman
+*.o
+*.out
+a.out
+
+# 编辑器 / 系统
+.DS_Store
+.vscode/
+.idea/
